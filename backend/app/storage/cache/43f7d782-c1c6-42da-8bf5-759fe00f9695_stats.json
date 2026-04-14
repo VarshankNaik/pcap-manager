@@ -1,0 +1,1 @@
+{"case_id": "43f7d782-c1c6-42da-8bf5-759fe00f9695", "stats": {"protocol_distribution": {"ICMP": 8}, "total_bytes": 592, "top_source_ips": [["192.168.100.138", 4], ["192.168.100.1", 4]], "top_destination_ips": [["192.168.100.1", 4], ["192.168.100.138", 4]], "top_source_ports": [], "top_dest_ports": []}}

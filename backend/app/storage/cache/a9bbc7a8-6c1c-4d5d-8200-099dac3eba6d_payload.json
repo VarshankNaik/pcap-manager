@@ -1,0 +1,1 @@
+{"case_id": "a9bbc7a8-6c1c-4d5d-8200-099dac3eba6d", "payload_analysis": {"keyword_hits": [], "file_transfers": [], "total_payloads": 0, "high_entropy_packets": [], "entropy_analysis": {"total_analysed": 0, "very_high_count": 0, "high_count": 0, "medium_count": 0, "low_count": 0, "mean_entropy": 0.0, "max_entropy": 0.0}}}

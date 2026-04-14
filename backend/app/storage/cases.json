@@ -1,0 +1,1028 @@
+{
+  "22773c2c-f7f5-452a-ad5b-6313c351aa84": {
+    "case_id": "22773c2c-f7f5-452a-ad5b-6313c351aa84",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "/home/kali/pcap-manager/backend/app/storage/uploads/22773c2c-f7f5-452a-ad5b-6313c351aa84_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-02-27T16:37:25.235465+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "466b5817-808c-468a-91f6-c409ac84e4b4": {
+    "case_id": "466b5817-808c-468a-91f6-c409ac84e4b4",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "/home/kali/pcap-manager/backend/app/storage/uploads/466b5817-808c-468a-91f6-c409ac84e4b4_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-02-27T16:41:43.860260+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "038d3734-fd5e-4b07-b628-612514d14814": {
+    "case_id": "038d3734-fd5e-4b07-b628-612514d14814",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "/home/kali/pcap-manager/backend/app/storage/uploads/038d3734-fd5e-4b07-b628-612514d14814_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-02-27T16:41:58.932031+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "273c239f-c19c-47c5-a9f0-12a02122fd01": {
+    "case_id": "273c239f-c19c-47c5-a9f0-12a02122fd01",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "/home/kali/pcap-manager/backend/app/storage/uploads/273c239f-c19c-47c5-a9f0-12a02122fd01_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-02-27T16:45:56.859179+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "5de558b6-3585-4311-a9ad-57d8f0292506": {
+    "case_id": "5de558b6-3585-4311-a9ad-57d8f0292506",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "/home/kali/pcap-manager/backend/app/storage/uploads/5de558b6-3585-4311-a9ad-57d8f0292506_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-02-27T16:49:50.292706+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "d70f76cf-14b9-4c54-a598-ac9842d3c7a6": {
+    "case_id": "d70f76cf-14b9-4c54-a598-ac9842d3c7a6",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "/home/kali/pcap-manager/backend/app/storage/uploads/d70f76cf-14b9-4c54-a598-ac9842d3c7a6_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-02-28T13:20:15.889036+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "f389d74b-e6a9-4b51-a7bc-8bb452ea9c00": {
+    "case_id": "f389d74b-e6a9-4b51-a7bc-8bb452ea9c00",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "/home/kali/pcap-manager/backend/app/storage/uploads/f389d74b-e6a9-4b51-a7bc-8bb452ea9c00_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-02-28T13:20:57.946058+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "5f98121c-801b-4c88-aa39-53c2729ee3b6": {
+    "case_id": "5f98121c-801b-4c88-aa39-53c2729ee3b6",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "/home/kali/pcap-manager/backend/app/storage/uploads/5f98121c-801b-4c88-aa39-53c2729ee3b6_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-02-28T13:23:28.438588+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "51f086e7-ed1d-4196-b1d9-f1feb8f508b4": {
+    "case_id": "51f086e7-ed1d-4196-b1d9-f1feb8f508b4",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "/home/kali/pcap-manager/backend/app/storage/uploads/51f086e7-ed1d-4196-b1d9-f1feb8f508b4_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-02-28T13:25:26.258100+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "8cc3ac5b-cc7e-4805-885f-addaf3cf0190": {
+    "case_id": "8cc3ac5b-cc7e-4805-885f-addaf3cf0190",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "/home/kali/pcap-manager/backend/app/storage/uploads/8cc3ac5b-cc7e-4805-885f-addaf3cf0190_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-03-31T12:39:49.281452+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "204465cd-dc2c-4b6b-ae2e-e17a7cd3f611": {
+    "case_id": "204465cd-dc2c-4b6b-ae2e-e17a7cd3f611",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "/home/kali/pcap-manager/backend/app/storage/uploads/204465cd-dc2c-4b6b-ae2e-e17a7cd3f611_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-03-31T12:39:56.238497+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "e772751b-79ef-4e63-bea6-79afee8dbc50": {
+    "case_id": "e772751b-79ef-4e63-bea6-79afee8dbc50",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "/home/kali/pcap-manager/backend/app/storage/uploads/e772751b-79ef-4e63-bea6-79afee8dbc50_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-03-31T12:42:02.797509+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "5b2fb100-fadc-4340-857a-344e2456b3f0": {
+    "case_id": "5b2fb100-fadc-4340-857a-344e2456b3f0",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "/home/kali/pcap-manager/backend/app/storage/uploads/5b2fb100-fadc-4340-857a-344e2456b3f0_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-03-31T18:34:14.161317+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "7516f0c1-fa80-4ff2-a687-fa9876ef6ca5": {
+    "case_id": "7516f0c1-fa80-4ff2-a687-fa9876ef6ca5",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\7516f0c1-fa80-4ff2-a687-fa9876ef6ca5_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-04-11T21:56:06.733293+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "bec3740b-b384-4811-acda-3a57853b7c19": {
+    "case_id": "bec3740b-b384-4811-acda-3a57853b7c19",
+    "filename": "log.pcap",
+    "file_size": 23104,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\bec3740b-b384-4811-acda-3a57853b7c19_log.pcap",
+    "hashes": {
+      "md5": "da7cfc4695c22549d3e461f78d902cb4",
+      "sha256": "2e6b38f2278f48af7d13ea821fcd7c49bde31011f8470d9254c5671bdbd90adc"
+    },
+    "summary": {
+      "total_packets": 62,
+      "first_timestamp": 1769445582.47913,
+      "last_timestamp": 1769445587.47504,
+      "duration_seconds": 4.9959
+    },
+    "ingestion_time": "2026-04-11T22:25:28.950441+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "b0453591-2d41-4c0e-829f-e8f8c00a368a": {
+    "case_id": "b0453591-2d41-4c0e-829f-e8f8c00a368a",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\b0453591-2d41-4c0e-829f-e8f8c00a368a_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-04-11T22:25:59.721053+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "e1c59dd9-9ac4-430c-8e71-ce7a41982e00": {
+    "case_id": "e1c59dd9-9ac4-430c-8e71-ce7a41982e00",
+    "filename": "0day.pcap",
+    "file_size": 4101295,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\e1c59dd9-9ac4-430c-8e71-ce7a41982e00_0day.pcap",
+    "hashes": {
+      "md5": "b2066242598b590772d59c5984b0c321",
+      "sha256": "b89636f3f4dfb6afc0420c4dbc92da9004554f662d47e37852b003ee942e8885"
+    },
+    "summary": {
+      "total_packets": 14057,
+      "first_timestamp": 1614087102.215211,
+      "last_timestamp": 1614087396.678162,
+      "duration_seconds": 294.463
+    },
+    "ingestion_time": "2026-04-12T08:48:53.191524+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "1c3221da-d242-4452-8d0d-5afd2adbd85e": {
+    "case_id": "1c3221da-d242-4452-8d0d-5afd2adbd85e",
+    "filename": "safe.pcapng",
+    "file_size": 5591504,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\1c3221da-d242-4452-8d0d-5afd2adbd85e_safe.pcapng",
+    "hashes": {
+      "md5": "8ad7cb0a39991a251d39e7698beb7a07",
+      "sha256": "035cbdde844a2e3a69867534ab87ad4bcd54c24a59725995a9fd022584320225"
+    },
+    "summary": {
+      "total_packets": 7264,
+      "first_timestamp": 1775983825.87784,
+      "last_timestamp": 1775983847.33519,
+      "duration_seconds": 21.4574
+    },
+    "ingestion_time": "2026-04-12T08:51:33.263341+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "9e4510d9-7961-4f0c-94e1-46c31485fbb6": {
+    "case_id": "9e4510d9-7961-4f0c-94e1-46c31485fbb6",
+    "filename": "safe.pcapng",
+    "file_size": 5591504,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\9e4510d9-7961-4f0c-94e1-46c31485fbb6_safe.pcapng",
+    "hashes": {
+      "md5": "8ad7cb0a39991a251d39e7698beb7a07",
+      "sha256": "035cbdde844a2e3a69867534ab87ad4bcd54c24a59725995a9fd022584320225"
+    },
+    "summary": {
+      "total_packets": 7264,
+      "first_timestamp": 1775983825.87784,
+      "last_timestamp": 1775983847.33519,
+      "duration_seconds": 21.4574
+    },
+    "ingestion_time": "2026-04-12T08:52:19.433893+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "ec323fcf-1e40-4082-bee9-9e7d06f4abb4": {
+    "case_id": "ec323fcf-1e40-4082-bee9-9e7d06f4abb4",
+    "filename": "safe.pcapng",
+    "file_size": 5591504,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\ec323fcf-1e40-4082-bee9-9e7d06f4abb4_safe.pcapng",
+    "hashes": {
+      "md5": "8ad7cb0a39991a251d39e7698beb7a07",
+      "sha256": "035cbdde844a2e3a69867534ab87ad4bcd54c24a59725995a9fd022584320225"
+    },
+    "summary": {
+      "total_packets": 7264,
+      "first_timestamp": 1775983825.87784,
+      "last_timestamp": 1775983847.33519,
+      "duration_seconds": 21.4574
+    },
+    "ingestion_time": "2026-04-12T09:09:13.837529+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "7fae5c93-da08-4340-9662-6c2acfe616b3": {
+    "case_id": "7fae5c93-da08-4340-9662-6c2acfe616b3",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\7fae5c93-da08-4340-9662-6c2acfe616b3_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-04-12T11:22:30.065876+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "5d9014bc-351e-4694-a8ec-17d269771b96": {
+    "case_id": "5d9014bc-351e-4694-a8ec-17d269771b96",
+    "filename": "safe.pcapng",
+    "file_size": 5591504,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\5d9014bc-351e-4694-a8ec-17d269771b96_safe.pcapng",
+    "hashes": {
+      "md5": "8ad7cb0a39991a251d39e7698beb7a07",
+      "sha256": "035cbdde844a2e3a69867534ab87ad4bcd54c24a59725995a9fd022584320225"
+    },
+    "summary": {
+      "total_packets": 7264,
+      "first_timestamp": 1775983825.87784,
+      "last_timestamp": 1775983847.33519,
+      "duration_seconds": 21.4574
+    },
+    "ingestion_time": "2026-04-12T11:23:48.107821+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "cfa52abd-a321-49db-bb3d-c86c25e0072f": {
+    "case_id": "cfa52abd-a321-49db-bb3d-c86c25e0072f",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\cfa52abd-a321-49db-bb3d-c86c25e0072f_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-04-12T11:26:21.479684+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "c9918ec8-f3f6-45fb-8c10-6e79d1be0ee5": {
+    "case_id": "c9918ec8-f3f6-45fb-8c10-6e79d1be0ee5",
+    "filename": "0day.pcap",
+    "file_size": 4101295,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\c9918ec8-f3f6-45fb-8c10-6e79d1be0ee5_0day.pcap",
+    "hashes": {
+      "md5": "b2066242598b590772d59c5984b0c321",
+      "sha256": "b89636f3f4dfb6afc0420c4dbc92da9004554f662d47e37852b003ee942e8885"
+    },
+    "summary": {
+      "total_packets": 14057,
+      "first_timestamp": 1614087102.215211,
+      "last_timestamp": 1614087396.678162,
+      "duration_seconds": 294.463
+    },
+    "ingestion_time": "2026-04-12T11:26:49.874194+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "21ec8213-4240-4796-92d4-5216a10dfac6": {
+    "case_id": "21ec8213-4240-4796-92d4-5216a10dfac6",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\21ec8213-4240-4796-92d4-5216a10dfac6_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-04-12T11:47:56.255958+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "dc27871e-9589-4509-b773-0539deeb6aab": {
+    "case_id": "dc27871e-9589-4509-b773-0539deeb6aab",
+    "filename": "bruteforce.pcap",
+    "file_size": 55167,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\dc27871e-9589-4509-b773-0539deeb6aab_bruteforce.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-04-12T13:14:01.754832+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "91d610e5-dbcc-4202-8e39-5f343e4322e9": {
+    "case_id": "91d610e5-dbcc-4202-8e39-5f343e4322e9",
+    "filename": "0day.pcap",
+    "file_size": 4101295,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\91d610e5-dbcc-4202-8e39-5f343e4322e9_0day.pcap",
+    "hashes": {
+      "md5": "b2066242598b590772d59c5984b0c321",
+      "sha256": "b89636f3f4dfb6afc0420c4dbc92da9004554f662d47e37852b003ee942e8885"
+    },
+    "summary": {
+      "total_packets": 14057,
+      "first_timestamp": 1614087102.215211,
+      "last_timestamp": 1614087396.678162,
+      "duration_seconds": 294.463
+    },
+    "ingestion_time": "2026-04-12T17:35:01.131607+00:00",
+    "analyst": "01",
+    "notes": "test"
+  },
+  "4347eba5-4b3a-4b7d-895c-34dff2295a64": {
+    "case_id": "4347eba5-4b3a-4b7d-895c-34dff2295a64",
+    "filename": "modified.pcap",
+    "file_size": 55167,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\4347eba5-4b3a-4b7d-895c-34dff2295a64_modified.pcap",
+    "hashes": {
+      "md5": "6969e09897fd7f093ec86bc0e65c3182",
+      "sha256": "acb2a49499226ea35159fe3a9ff71ee381257c69104d515cf4f0fd8a687bb407"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-04-12T18:03:47.450049+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "40808f5d-4510-46bc-980b-1903e0ed9f3a": {
+    "case_id": "40808f5d-4510-46bc-980b-1903e0ed9f3a",
+    "filename": "modified.pcap",
+    "file_size": 55167,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\40808f5d-4510-46bc-980b-1903e0ed9f3a_modified.pcap",
+    "hashes": {
+      "md5": "6969e09897fd7f093ec86bc0e65c3182",
+      "sha256": "acb2a49499226ea35159fe3a9ff71ee381257c69104d515cf4f0fd8a687bb407"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-04-12T18:13:25.965680+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "f019aaa8-3a01-43c6-9be8-477105fe72fc": {
+    "case_id": "f019aaa8-3a01-43c6-9be8-477105fe72fc",
+    "filename": "modified.pcap",
+    "file_size": 55167,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\f019aaa8-3a01-43c6-9be8-477105fe72fc_modified.pcap",
+    "hashes": {
+      "md5": "6969e09897fd7f093ec86bc0e65c3182",
+      "sha256": "acb2a49499226ea35159fe3a9ff71ee381257c69104d515cf4f0fd8a687bb407"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-04-12T18:23:00.994332+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "c0d2879d-0d5c-43c3-9d4d-2f00433330dd": {
+    "case_id": "c0d2879d-0d5c-43c3-9d4d-2f00433330dd",
+    "filename": "modified.pcap",
+    "file_size": 55167,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\c0d2879d-0d5c-43c3-9d4d-2f00433330dd_modified.pcap",
+    "hashes": {
+      "md5": "6969e09897fd7f093ec86bc0e65c3182",
+      "sha256": "acb2a49499226ea35159fe3a9ff71ee381257c69104d515cf4f0fd8a687bb407"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-04-12T18:23:30.882359+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "77e8217a-1a38-491d-99e4-050b8ea8dc4a": {
+    "case_id": "77e8217a-1a38-491d-99e4-050b8ea8dc4a",
+    "filename": "modified.pcap",
+    "file_size": 55167,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\77e8217a-1a38-491d-99e4-050b8ea8dc4a_modified.pcap",
+    "hashes": {
+      "md5": "b163af6e2aed05365a9a3b5b0cdbe4fd",
+      "sha256": "4b68d2fbc1bb1432978a8044466783073a438644567b6c772a3baaa619c5c917"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-04-12T18:27:30.076923+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "2575fe66-ece4-4397-bd0b-1a252e757f48": {
+    "case_id": "2575fe66-ece4-4397-bd0b-1a252e757f48",
+    "filename": "bruteforce-edit.pcap",
+    "file_size": 55167,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\2575fe66-ece4-4397-bd0b-1a252e757f48_bruteforce-edit.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-04-12T18:30:58.188450+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "d0b5c218-5d13-443a-978a-d18f7b61b8f2": {
+    "case_id": "d0b5c218-5d13-443a-978a-d18f7b61b8f2",
+    "filename": "bruteforce-edit.pcap",
+    "file_size": 55167,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\d0b5c218-5d13-443a-978a-d18f7b61b8f2_bruteforce-edit.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-04-12T18:31:29.232379+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "1b1f3685-955e-40ee-af3c-b2fe39877df2": {
+    "case_id": "1b1f3685-955e-40ee-af3c-b2fe39877df2",
+    "filename": "bruteforce-edit.pcap",
+    "file_size": 55167,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\1b1f3685-955e-40ee-af3c-b2fe39877df2_bruteforce-edit.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-04-12T18:32:15.667758+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "15ef63ed-44c1-4dc5-b5d7-674f54681386": {
+    "case_id": "15ef63ed-44c1-4dc5-b5d7-674f54681386",
+    "filename": "bruteforce-edit.pcap",
+    "file_size": 55167,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\15ef63ed-44c1-4dc5-b5d7-674f54681386_bruteforce-edit.pcap",
+    "hashes": {
+      "md5": "4780f5090fbc44bcf58d2b989d569a68",
+      "sha256": "d06135c0405803a0a6fbf0b595ba6e2b9264a9cbea4f012b6fbb9b6ee596e402"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-04-12T18:38:20.374041+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "460c53fe-7fa2-49a7-9266-fc1ece52795b": {
+    "case_id": "460c53fe-7fa2-49a7-9266-fc1ece52795b",
+    "filename": "bruteforce-edit.pcap",
+    "file_size": 55167,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\460c53fe-7fa2-49a7-9266-fc1ece52795b_bruteforce-edit.pcap",
+    "hashes": {
+      "md5": "bddcec5373aefb409c88c50d6b1611c7",
+      "sha256": "2a5e690770e9377f4fbd92d8c8c7799498d36e41ec9e6d718c3329fa613869fe"
+    },
+    "summary": {
+      "total_packets": 606,
+      "first_timestamp": 1389721044.820046,
+      "last_timestamp": 1389721103.938346,
+      "duration_seconds": 59.1183
+    },
+    "ingestion_time": "2026-04-12T18:38:44.274349+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "e02a1397-35a2-44bd-b3b6-1fc530e6aa3d": {
+    "case_id": "e02a1397-35a2-44bd-b3b6-1fc530e6aa3d",
+    "filename": "0day.pcap",
+    "file_size": 4101295,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\e02a1397-35a2-44bd-b3b6-1fc530e6aa3d_0day.pcap",
+    "hashes": {
+      "md5": "b2066242598b590772d59c5984b0c321",
+      "sha256": "b89636f3f4dfb6afc0420c4dbc92da9004554f662d47e37852b003ee942e8885"
+    },
+    "summary": {
+      "total_packets": 14057,
+      "first_timestamp": 1614087102.215211,
+      "last_timestamp": 1614087396.678162,
+      "duration_seconds": 294.463
+    },
+    "ingestion_time": "2026-04-12T18:47:58.953165+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "1b13541a-baf6-420c-8f7f-c0bd72312bb0": {
+    "case_id": "1b13541a-baf6-420c-8f7f-c0bd72312bb0",
+    "filename": "safe.pcapng",
+    "file_size": 5591504,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\1b13541a-baf6-420c-8f7f-c0bd72312bb0_safe.pcapng",
+    "hashes": {
+      "md5": "8ad7cb0a39991a251d39e7698beb7a07",
+      "sha256": "035cbdde844a2e3a69867534ab87ad4bcd54c24a59725995a9fd022584320225"
+    },
+    "summary": {
+      "total_packets": 7264,
+      "first_timestamp": 1775983825.87784,
+      "last_timestamp": 1775983847.33519,
+      "duration_seconds": 21.4574
+    },
+    "ingestion_time": "2026-04-12T19:08:33.656967+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "b0553298-9fb1-4dcb-ad0d-09a1b4b87507": {
+    "case_id": "b0553298-9fb1-4dcb-ad0d-09a1b4b87507",
+    "filename": "log.pcap",
+    "file_size": 23104,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\b0553298-9fb1-4dcb-ad0d-09a1b4b87507_log.pcap",
+    "hashes": {
+      "md5": "da7cfc4695c22549d3e461f78d902cb4",
+      "sha256": "2e6b38f2278f48af7d13ea821fcd7c49bde31011f8470d9254c5671bdbd90adc"
+    },
+    "summary": {
+      "total_packets": 62,
+      "first_timestamp": 1769445582.47913,
+      "last_timestamp": 1769445587.47504,
+      "duration_seconds": 4.9959
+    },
+    "ingestion_time": "2026-04-12T19:09:36.407305+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "0fff46bc-fdfa-4b91-8fdc-516345419690": {
+    "case_id": "0fff46bc-fdfa-4b91-8fdc-516345419690",
+    "filename": "05_icmp_flood.pcap",
+    "file_size": 46405,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\0fff46bc-fdfa-4b91-8fdc-516345419690_05_icmp_flood.pcap",
+    "hashes": {
+      "md5": "f75e22dcac3d01863d4b3006d1b5639c",
+      "sha256": "93332c21e92f6ccd88a9ae982f1129d73820162e98e857b324fd80e65b4f0971"
+    },
+    "summary": {
+      "total_packets": 510,
+      "first_timestamp": 1710004000.283,
+      "last_timestamp": 1710004006.487,
+      "duration_seconds": 6.204
+    },
+    "ingestion_time": "2026-04-12T19:47:42.966850+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "9f9999d5-e128-4a0d-a0af-e4b9a07ea46b": {
+    "case_id": "9f9999d5-e128-4a0d-a0af-e4b9a07ea46b",
+    "filename": "07_syn_flood.pcap",
+    "file_size": 44690,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\9f9999d5-e128-4a0d-a0af-e4b9a07ea46b_07_syn_flood.pcap",
+    "hashes": {
+      "md5": "d69acc239b8cada48015293e534860ca",
+      "sha256": "181958c98c1683f7d4a75a9ed6ef962663b6eab480816de662b26344680c8f24"
+    },
+    "summary": {
+      "total_packets": 510,
+      "first_timestamp": 1710006000.4,
+      "last_timestamp": 1710006009.34,
+      "duration_seconds": 8.94
+    },
+    "ingestion_time": "2026-04-12T19:48:43.248236+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "2a56e943-f060-42ca-af6e-b10a4f08eb02": {
+    "case_id": "2a56e943-f060-42ca-af6e-b10a4f08eb02",
+    "filename": "03_password_spray.pcap",
+    "file_size": 46790,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\2a56e943-f060-42ca-af6e-b10a4f08eb02_03_password_spray.pcap",
+    "hashes": {
+      "md5": "f3737dac104b54ef696e2373cd914174",
+      "sha256": "7ef18415baff416bc82683e9b20eafeb08f94822db508873bdb266425a4a3e12"
+    },
+    "summary": {
+      "total_packets": 511,
+      "first_timestamp": 1710002000.038,
+      "last_timestamp": 1710002011.81,
+      "duration_seconds": 11.772
+    },
+    "ingestion_time": "2026-04-12T19:49:14.173591+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "5d84df63-982f-4257-83f9-a930c64008c5": {
+    "case_id": "5d84df63-982f-4257-83f9-a930c64008c5",
+    "filename": "08_dns_exfil.pcap",
+    "file_size": 47034,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\5d84df63-982f-4257-83f9-a930c64008c5_08_dns_exfil.pcap",
+    "hashes": {
+      "md5": "5652d133e8c574bb1f40813f643f9ffc",
+      "sha256": "db84031e63542dd6c2eee81631cdaaadada46121ba09c18720e14c7521e822d2"
+    },
+    "summary": {
+      "total_packets": 506,
+      "first_timestamp": 1710007005.002,
+      "last_timestamp": 1710007015.794,
+      "duration_seconds": 10.792
+    },
+    "ingestion_time": "2026-04-12T19:49:37.251375+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "9e600edb-d94b-484b-86c0-98395116af73": {
+    "case_id": "9e600edb-d94b-484b-86c0-98395116af73",
+    "filename": "02_brute_force.pcap",
+    "file_size": 46906,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\9e600edb-d94b-484b-86c0-98395116af73_02_brute_force.pcap",
+    "hashes": {
+      "md5": "fb3de03953f1b5277d809a87cbbe82f2",
+      "sha256": "b9ca03adad4d573df07da358163a9910ee68c9bc5e34a1b982d2aa464383f6dd"
+    },
+    "summary": {
+      "total_packets": 510,
+      "first_timestamp": 1710001000.137,
+      "last_timestamp": 1710001009.761,
+      "duration_seconds": 9.624
+    },
+    "ingestion_time": "2026-04-12T19:50:01.518506+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "c35a4f2e-8571-4d0b-b2fc-a90718ab12a7": {
+    "case_id": "c35a4f2e-8571-4d0b-b2fc-a90718ab12a7",
+    "filename": "08_dns_exfil.pcap",
+    "file_size": 47034,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\c35a4f2e-8571-4d0b-b2fc-a90718ab12a7_08_dns_exfil.pcap",
+    "hashes": {
+      "md5": "5652d133e8c574bb1f40813f643f9ffc",
+      "sha256": "db84031e63542dd6c2eee81631cdaaadada46121ba09c18720e14c7521e822d2"
+    },
+    "summary": {
+      "total_packets": 506,
+      "first_timestamp": 1710007005.002,
+      "last_timestamp": 1710007015.794,
+      "duration_seconds": 10.792
+    },
+    "ingestion_time": "2026-04-12T19:54:39.736573+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "e09fce08-9ef9-435e-8d30-82884f0997b5": {
+    "case_id": "e09fce08-9ef9-435e-8d30-82884f0997b5",
+    "filename": "05_icmp_flood.pcap",
+    "file_size": 22524,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\e09fce08-9ef9-435e-8d30-82884f0997b5_05_icmp_flood.pcap",
+    "hashes": {
+      "md5": "89667a9ad942f97e5b9897e5d7659b94",
+      "sha256": "1d517339e96d53019abdee4fc0b051b7f92bb23d9d92dc8ce0df85a50f62d67b"
+    },
+    "summary": {
+      "total_packets": 250,
+      "first_timestamp": 1700000000.0,
+      "last_timestamp": 1700000016.185,
+      "duration_seconds": 16.185
+    },
+    "ingestion_time": "2026-04-12T20:45:25.671740+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "8bfbca0c-024b-4034-80df-494c2999a494": {
+    "case_id": "8bfbca0c-024b-4034-80df-494c2999a494",
+    "filename": "03_password_spray.pcap",
+    "file_size": 46790,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\8bfbca0c-024b-4034-80df-494c2999a494_03_password_spray.pcap",
+    "hashes": {
+      "md5": "f3737dac104b54ef696e2373cd914174",
+      "sha256": "7ef18415baff416bc82683e9b20eafeb08f94822db508873bdb266425a4a3e12"
+    },
+    "summary": {
+      "total_packets": 511,
+      "first_timestamp": 1710002000.038,
+      "last_timestamp": 1710002011.81,
+      "duration_seconds": 11.772
+    },
+    "ingestion_time": "2026-04-13T07:22:14.033081+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "82152f0e-11d8-4de5-8f5e-46b760aba132": {
+    "case_id": "82152f0e-11d8-4de5-8f5e-46b760aba132",
+    "filename": "07_syn_flood.pcap",
+    "file_size": 44690,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\82152f0e-11d8-4de5-8f5e-46b760aba132_07_syn_flood.pcap",
+    "hashes": {
+      "md5": "d69acc239b8cada48015293e534860ca",
+      "sha256": "181958c98c1683f7d4a75a9ed6ef962663b6eab480816de662b26344680c8f24"
+    },
+    "summary": {
+      "total_packets": 510,
+      "first_timestamp": 1710006000.4,
+      "last_timestamp": 1710006009.34,
+      "duration_seconds": 8.94
+    },
+    "ingestion_time": "2026-04-14T11:18:22.074345+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "b6b023d1-1834-44d0-a1c9-9b4c3848ee8a": {
+    "case_id": "b6b023d1-1834-44d0-a1c9-9b4c3848ee8a",
+    "filename": "attack_icmp_flood.pcap",
+    "file_size": 343898,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\b6b023d1-1834-44d0-a1c9-9b4c3848ee8a_attack_icmp_flood.pcap",
+    "hashes": {
+      "md5": "8621826e78e0f0a0056b2915fbd494eb",
+      "sha256": "55f6efa7131a9848f223cfa99328c90479fe50f11a14becc9045f6099b84e81a"
+    },
+    "summary": {
+      "total_packets": 879,
+      "first_timestamp": 1700003999.999142,
+      "last_timestamp": 1700004012.187926,
+      "duration_seconds": 12.1888
+    },
+    "ingestion_time": "2026-04-14T11:44:33.393658+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "af3c5790-2c28-47b5-b34f-dab012bb3c73": {
+    "case_id": "af3c5790-2c28-47b5-b34f-dab012bb3c73",
+    "filename": "attack_brute_force.pcap",
+    "file_size": 64217,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\af3c5790-2c28-47b5-b34f-dab012bb3c73_attack_brute_force.pcap",
+    "hashes": {
+      "md5": "345be0a13b7937dfb8d986659b1f5262",
+      "sha256": "bb7982f983c4e139e52288c4ee2ae4735d4d0e7c1d4c8a5c3cfeb82af9f2bd62"
+    },
+    "summary": {
+      "total_packets": 905,
+      "first_timestamp": 1700001000.0,
+      "last_timestamp": 1700001022.611847,
+      "duration_seconds": 22.6118
+    },
+    "ingestion_time": "2026-04-14T11:45:34.674524+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "43f7d782-c1c6-42da-8bf5-759fe00f9695": {
+    "case_id": "43f7d782-c1c6-42da-8bf5-759fe00f9695",
+    "filename": "icmp_echo.pcapng",
+    "file_size": 912,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\43f7d782-c1c6-42da-8bf5-759fe00f9695_icmp_echo.pcapng",
+    "hashes": {
+      "md5": "04340afcc5f7b4f3e12916c2dbd5c8aa",
+      "sha256": "132accec4fc83a373ab15e7bb525dd8fb1f7935a105710d43a0b53a9a018b385"
+    },
+    "summary": {
+      "total_packets": 8,
+      "first_timestamp": 1246563718.226354,
+      "last_timestamp": 1246563721.230146,
+      "duration_seconds": 3.0038
+    },
+    "ingestion_time": "2026-04-14T11:48:12.466589+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "a9bbc7a8-6c1c-4d5d-8200-099dac3eba6d": {
+    "case_id": "a9bbc7a8-6c1c-4d5d-8200-099dac3eba6d",
+    "filename": "03_password_spray.pcap",
+    "file_size": 514,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\a9bbc7a8-6c1c-4d5d-8200-099dac3eba6d_03_password_spray.pcap",
+    "hashes": {
+      "md5": "050d2d3002c5e8d36d5a65d3393d9601",
+      "sha256": "066b9c389c931c2d4681d06687f2ef379ac8f5c4740c07f0e33b8966f48c9abf"
+    },
+    "summary": {
+      "total_packets": 7,
+      "first_timestamp": 1700000000.0,
+      "last_timestamp": 1700000018.0,
+      "duration_seconds": 18.0
+    },
+    "ingestion_time": "2026-04-14T11:49:03.933736+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  },
+  "19d19e23-bf65-4666-bcc4-71a23ba0ad34": {
+    "case_id": "19d19e23-bf65-4666-bcc4-71a23ba0ad34",
+    "filename": "03_password_spray.pcap",
+    "file_size": 46790,
+    "save_path": "C:\\PCAP\\pcap-manager\\backend\\app\\storage\\uploads\\19d19e23-bf65-4666-bcc4-71a23ba0ad34_03_password_spray.pcap",
+    "hashes": {
+      "md5": "f3737dac104b54ef696e2373cd914174",
+      "sha256": "7ef18415baff416bc82683e9b20eafeb08f94822db508873bdb266425a4a3e12"
+    },
+    "summary": {
+      "total_packets": 511,
+      "first_timestamp": 1710002000.038,
+      "last_timestamp": 1710002011.81,
+      "duration_seconds": 11.772
+    },
+    "ingestion_time": "2026-04-14T12:45:01.651058+00:00",
+    "analyst": "analyst",
+    "notes": ""
+  }
+}

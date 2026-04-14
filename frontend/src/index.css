@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --bg:        #0e1117;
+  --surface:   #161b27;
+  --surface2:  #1c2233;
+  --border:    #252d3f;
+  --border2:   #2e3a52;
+  --accent:    #4c9bf8;
+  --accent-dim: rgba(76,155,248,0.1);
+  --orange:    #e8823a;
+  --green:     #3eb87a;
+  --yellow:    #d4a72c;
+  --red:       #e05252;
+  --purple:    #9b7fd4;
+  --text:      #d4dae8;
+  --text-dim:  #8c9ab5;
+  --muted:     #5c6b84;
+  --muted2:    #2e3a52;
+  --font-mono: 'JetBrains Mono', 'Consolas', monospace;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --radius:    4px;
+  --transition: 0.18s ease;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+
+/* ── SUBTLE BG TEXTURE (no grid) ── */
+.grid-bg {
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background: radial-gradient(ellipse 70% 50% at 50% 0%, rgba(76,155,248,0.04) 0%, transparent 65%);
+}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.anim-fade-up   { animation: fadeUp 0.5s ease both; }
+.anim-fade-up-2 { animation: fadeUp 0.5s 0.1s ease both; }
+.anim-fade-up-3 { animation: fadeUp 0.5s 0.2s ease both; }
+.anim-fade-up-4 { animation: fadeUp 0.5s 0.3s ease both; }
+.anim-fade-up-5 { animation: fadeUp 0.5s 0.4s ease both; }
+.anim-fade-up-6 { animation: fadeUp 0.5s 0.5s ease both; }
+
+.blink { animation: blink 1.2s step-end infinite; }
+
+/* ── TYPOGRAPHY SCALE ── */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-body);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  color: var(--text);
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--text-dim);
+}
+
+/* ── GLOBAL ELEMENT DEFAULTS ── */
+nav  { font-size: 15px; }
+td   { font-size: 14px; padding: 10px 14px; }
+th   { font-size: 13px; padding: 10px 14px; }
+
+/* ── FONT SIZE OVERRIDES ────────────────────────────────────────────────
+   React renders fontSize:"12px" into the DOM as: font-size: 12px
+   CSS attribute selectors match this rendered format. !important is needed
+   because inline styles have highest specificity.
+────────────────────────────────────────────────────────────────────── */
+
+/* tiny mono labels → readable */
+[style*="font-size: 9px"]  { font-size: 13px !important; }
+[style*="font-size: 10px"] { font-size: 14px !important; }
+[style*="font-size: 11px"] { font-size: 14px !important; }
+
+/* small body text → comfortable */
+[style*="font-size: 12px"] { font-size: 15px !important; }
+[style*="font-size: 13px"] { font-size: 15px !important; }
+[style*="font-size: 14px"] { font-size: 16px !important; }
+
+/* medium text → slightly boosted */
+[style*="font-size: 15px"] { font-size: 17px !important; }
+[style*="font-size: 16px"] { font-size: 18px !important; }
+[style*="font-size: 17px"] { font-size: 19px !important; }
+
+/* large text → keep prominent */
+[style*="font-size: 18px"] { font-size: 20px !important; }
+[style*="font-size: 20px"] { font-size: 22px !important; }
+[style*="font-size: 22px"] { font-size: 24px !important; }
+[style*="font-size: 24px"] { font-size: 26px !important; }
+[style*="font-size: 26px"] { font-size: 28px !important; }
+
+/* stat numbers */
+[style*="font-size: 28px"] { font-size: 30px !important; }
+[style*="font-size: 30px"] { font-size: 32px !important; }
+[style*="font-size: 32px"] { font-size: 36px !important; }
+
+/* ── FOCUS ── */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

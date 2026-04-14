@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+scapy
+dpkt
+pydantic
+sqlalchemy
+aiofiles
+reportlab
+python-dotenv
+scikit-learn
+numpy

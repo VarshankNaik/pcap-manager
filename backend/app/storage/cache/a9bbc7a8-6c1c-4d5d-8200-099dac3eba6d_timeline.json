@@ -1,0 +1,1 @@
+{"case_id": "a9bbc7a8-6c1c-4d5d-8200-099dac3eba6d", "timeline": [{"timestamp": 1700000000.0, "event": "First Packet Captured", "detail": "Total packets in capture: 7"}, {"timestamp": 1700000000.0, "event": "Peak Traffic", "detail": "1 packets in 1-second window"}, {"timestamp": 1700000018.0, "event": "Last Packet Captured", "detail": "End of capture file"}]}
